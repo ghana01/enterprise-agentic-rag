@@ -9,3 +9,6 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest -v
+      - run: python benchmark.py
+      - run: pip install -r requirements.txt
+      - run: python -c "from app import app; assert app.title"
